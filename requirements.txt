@@ -1,0 +1,6 @@
+streamlit
+psutil
+requests
+packaging
+reportlab
+pytest
